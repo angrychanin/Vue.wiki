@@ -1,4 +1,4 @@
-<template>
+`<template>
   <mdb-card class="card-image mb-5 d-flex justify-content-center align-items-center">
     <mdb-form-inline class="md-form">
       <mdbIcon icon="search" />
@@ -26,4 +26,4 @@ export default {
   background-size: cover;
   height: 250px;
 }
-</style>
+</style>`
